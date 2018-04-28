@@ -4,7 +4,7 @@ PyDelhi has reached a large user base, and now we want to start a new project cr
 
 ### About
 
-PiedPyper will be an online web app which will gamify the process of learning various topics in computer science. Once developed, it will have an ssh server running. Once the person has registered, they will get login credentials and will get a complete environment to develop in. For instance, if someone chooses scientific python, they will get the SciPy stack installed (Jupiter Notebook, SciPy, NumPy, Matplotlib, etc.). The user will receive a number of tasks and will receive rewards for finishing them.
+PiedPyper will be an online app which will gamify the process of learning various topics in computer science. Once developed, it will have an ssh server running. Once the person has registered, they will get login credentials and will get a complete environment to develop in. For instance, if someone chooses scientific python, they will get the SciPy stack installed (Jupiter Notebook, SciPy, NumPy, Matplotlib, etc.). The user will receive a number of tasks and will receive rewards for finishing them.
 
 ## Creating your own projects
 
